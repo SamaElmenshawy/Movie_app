@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Document</title>
+</head>
+
+<body class="d-flex">
+
+    <nav>
+        <div class="logo  position-fixed">
+            <div class="d-flex h-100 p-3 flex-column  justify-content-between align-content-between">
+                <!-- <div class="box "></div> -->
+                 <img src="./logo.png" alt="logo" class="">
+                <button class="toggle-btn btn btn-primary " id="toggleSidebar">☰</button>
+                <div class=" d-flex flex-column ">
+                    <i class="fas fa-earth pb-3"></i>
+                    <i class="fas fa-search"></i>
+                </div>
+            </div>
+        </div>
+
+        <div id="sidebar" class="sidebar h-100 ">
+            <nav class=" navbar  p-3 h-100 ">
+
+
+                <div class=" flex-column justify-content-start align-content-between  ">
+                    <ul class="navbar-nav flex-column mb-4 h-100 pb-5">
+                        <li class="nav-item">
+                            <a class="nav-link " href="#" name="now_playing">New Playing</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#" name="popular">Popular</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#" name="top_rated">Top Rated</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#" name="Trending">Trending</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#" name="upcoming">Upcoming</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contact Us</a>
+                        </li>
+
+                    </ul>
+
+                    <div class="nov-footerr flex-column pt-5">
+                        <div>
+                            <i class="fa-brands fa-facebook-f"></i>
+                            <i class="fa-brands fa-twitter"></i>
+                            <i class="fas fa-earth"></i>
+                        </div>
+                        <p class="pt-3">Copyright © 2022 All Rights Reserved. <br>
+                            Created by <a href="https://github.com/SamaElmenshawy" class="link-danger fw-bold"
+                                target="_blank">Sama Yousef</a></p>
+                    </div>
+
+                </div>
+
+            </nav>
+        </div>
+
+
+    </nav>
+
+    <div class="container-fluid  ">
+        <section class="container-fluid main-box ">
+            <div class="  row d-flex flex-column">
+                <div class="search p-5">
+                    <input oninput="search()" type="text" id="search" class="form-control rounded-pill w-50 m-auto" placeholder="Search"
+                        aria-label="Username" >
+                        
+                </div>
+                <div class="content pb-5">
+                    <div class="container">
+                        <div class="row g-5" id="row">
+                            <!-- <div class="col-md-4 overflow-hidden position-relative">
+                            <div class="p-3">
+                                <div class="allbox ">
+                                <div class="img-box img-fluid"><img src="./1.jpg" alt="img"></div>
+                            
+                            <div class="text">
+                                <h2 class="animate__animated ">helllo</h2>
+                                <p class="prag">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus eveniet accusamu
+                                    s rerum quod quia dolorem natus? Quae quod nisi excepturi!</p>
+                                <h3>date</h3>
+                                <div class="pb-3"><i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                            </div>
+                                <div class="circle position-relative "><p class="position-absolute top-50 start-50 translate-middle">6.8</p></div>
+                            </div>
+                            </div>
+                            </div>
+
+                        </div> -->
+                        
+                            <div class="sk-fading-circle">
+                                <div class="sk-circle1 sk-circle"></div>
+                                <div class="sk-circle2 sk-circle"></div>
+                                <div class="sk-circle3 sk-circle"></div>
+                                <div class="sk-circle4 sk-circle"></div>
+                                <div class="sk-circle5 sk-circle"></div>
+                                <div class="sk-circle6 sk-circle"></div>
+                                <div class="sk-circle7 sk-circle"></div>
+                                <div class="sk-circle8 sk-circle"></div>
+                                <div class="sk-circle9 sk-circle"></div>
+                                <div class="sk-circle10 sk-circle"></div>
+                                <div class="sk-circle11 sk-circle"></div>
+                                <div class="sk-circle12 sk-circle"></div>
+                            </div>
+
+
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <footer id="contact">
+            <div class="container py-4">
+                <form >
+                    <div class="title pb-5">
+                        <h2>Contact us</h2>
+                    </div>
+                    <div class="row contactus pb-5 g-5">
+                        <div class="col-md-6 d-flex flex-column ">
+                            <input type="text" id="nameInput" class="form-control" placeholder="Enter Your Name">
+                            <input oninput="validatePhone()" type="number" id="phoneInput" class="form-control" placeholder="Enter Your Phone">
+                            <span class=" text-danger d-none" id="phone-hint">invalid phone number</span>
+                            <input oninput="validatePass()" type="text" id="passInput" class="form-control" placeholder="Enter Your Password">
+                            <span class=" text-danger d-none" id="pass-hint">phone must contain number & letters at least 8 characters </span>
+                        </div>
+                        <div class="col-md-6 d-flex flex-column">
+                            <input oninput="validateEmail()" type="email" id="emailInput" class="form-control" placeholder="Enter Your Email">
+                            <span class="text-danger d-none" id="email-hint">invalid email , try example@gmail.com</span>
+                            <input oninput="validateAge()"   type="number" id="ageInput" class="form-control" placeholder="Enter Your Age">
+                            <span class="text-danger d-none" id="age-hint">Your age must by over 16+</span>
+                            <input oninput="validateRepass()" type="text" id="repassInput" class="form-control" placeholder="ReEnter Your Password">
+                            <span  class="text-danger d-none" id="repass-hint">password not match</span>
+                        </div>
+                    </div>
+                    <button onclick="validateAllinputs()" type="button" class="btn btn-submit move" id="submit">Submit</button>
+                </form>
+            </div>
+        </footer>
+    </div>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
